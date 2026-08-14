@@ -41,6 +41,10 @@ sales-data-etl-pipeline/
 │   ├── raw/
 │   └── processed/
 │
+├──powerBI/
+│    ├── Project Dashboard.pbix
+│    └── dashboard.png
+│
 ├── sql/
 │   └── sales_analysis.sql
 │
